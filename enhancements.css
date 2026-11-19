@@ -178,6 +178,12 @@
 .research-points h3 { margin: 10px 0 8px; font-size: 1.1rem; letter-spacing: -.03em; }
 .research-points p { margin: 0; color: var(--muted); font-size: .84rem; }
 
+.engineering-experience { margin-top: 12px; margin-bottom: 54px; }
+.engineering-experience > .section-kicker { margin-bottom: 14px; }
+.engineering-card { padding: 34px 38px; border: 1px solid var(--line); background: linear-gradient(120deg, rgba(185, 255, 75, .06), rgba(12, 29, 24, .84) 48%); }
+.engineering-card h2 { color: var(--cyan); font-size: clamp(1.6rem, 3vw, 2.5rem); }
+.engineering-card p { max-width: 880px; margin: 18px 0 0; color: var(--muted); font-size: .96rem; }
+
 .research-jump {
   display: inline-block;
   margin-top: 27px;
@@ -270,6 +276,8 @@ main > section { position: relative; z-index: 2; }
   .circuit-bg i:nth-child(n) { --arc: 28px; }
   .home .hero::before { left: -20vw; width: 125vw; height: 63%; opacity: .24; }
   .research-section { grid-template-columns: 1fr; gap: 22px; margin-bottom: 65px; padding: 25px; }
+  .engineering-experience { margin-bottom: 38px; }
+  .engineering-card { padding: 25px; }
   .course-reflection { margin-top: 32px; padding: 25px; }
   .research-points { grid-template-columns: 1fr; }
   .research-points article { padding: 18px 0; }
@@ -286,3 +294,21 @@ main > section { position: relative; z-index: 2; }
   .project-full:target,
   .contact-grid:target a:nth-of-type(-n + 2) { animation: none; }
 }
+
+/* Static visual system: a near-black green background with no motion. */
+:root { --ink: #020805; }
+html, body { background: #020805; scroll-behavior: auto; }
+.circuit-bg { background: #020805; }
+.circuit-bg::before,
+.circuit-bg::after,
+.circuit-bg i { display: none; }
+.reveal,
+.reveal.in-view { opacity: 1; transform: none; }
+*, *::before, *::after { animation: none !important; transition: none !important; }
+
+.numbers.single-stat { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+.numbers.single-stat div { border-right: 0; }
+.numbers.single-stat strong { font-size: clamp(1.35rem, 2.3vw, 2rem); letter-spacing: -.04em; }
+.featured-card > .card-hit-area { z-index: 5; cursor: pointer; }
+.watch-preview::after,
+.watch-preview .preview-project-image { pointer-events: none; }
